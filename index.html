@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convertidor de Divisas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💱 Convertidor de Divisas</h1>
+    <label>Cantidad en pesos mexicanos (MXN):</label>
+    <input type="number" id="cantidad" placeholder="Ej. 1000" />
+
+    <label>Convertir a:</label>
+    <select id="moneda">
+      <option value="USD">Dólares (USD)</option>
+      <option value="EUR">Euros (EUR)</option>
+      <option value="JPY">Yenes (JPY)</option>
+      <option value="GBP">Libras (GBP)</option>
+    </select>
+
+    <button id="convertir">Convertir</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="js/MiScript.js"></script>
+</body>
+</html>
